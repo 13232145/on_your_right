@@ -9,12 +9,12 @@ card-image: img/muller_cabinet.jpg
 
 = Coalition Affairs
 
-Our coalition is in trouble. The right-leaning members of the Center [? if in_grand_coalition: and DVP ?] are constantly criticizing us for our policies, and are threatening to call a vote of no confidence to collapse this government[? if spd_prussia :, or to do the same for our government in the state of Prussia ?].
+Our coalition of backstabbers is once again in trouble. The other right-leaning members of the Center [? if in_grand_coalition: and DVP ?] are constantly criticizing us for our policies, and are threatening to call a vote of no confidence to collapse this government[? if spd_prussia :, or to do the same for our government in the state of Prussia ?].
 
 How do we reduce tensions with the coalition?
 
 - @promise_cuts: Agree to the bourgeois plans to cut welfare.
-- @resources: Use our party resources to support our allies.
+- @resources: Use our party resources to bribe the right.
 - @bring_down: Instead, we will bring down the government with a no-confidence vote, and call for new elections.
 - @no_change: Take none of these actions.
 - @easy_discard
@@ -23,7 +23,7 @@ How do we reduce tensions with the coalition?
 @promise_cuts
 on-arrival: workers_spd -= 5; unemployed_spd -= 6; workers_kpd += 5; unemployed_kpd += 3; unemployed_nsdap += 3; left_dissent += 10; labor_dissent += 5; welfare -= 1; budget += 1; coalition_dissent = 0
 
-Fine. By cutting welfare, we have reduced dissent within the coalition.
+By cutting welfare and consigning workers to starvation and death, we have done our part for our capitalist masters.
 
 @resources
 subtitle: -2 resources
@@ -32,7 +32,7 @@ unavailable-subtitle: Not enough resources (need 2).
 choose-if: resources >= 2
 on-arrival: resources -= 2; coalition_dissent -= 1
 
-By transferring campaign funds to our coalition partners, we can make our policies more acceptable to them. Some would call this corruption, but perhaps it is necessary to save democracy.
+By gifting the workers' donations to those who oppress them, we can forestall our downfall. Some would call this corruption and rank cowardice, but we are simply displaying solidarity with the bourgeoisie.
 
 @no_change
 
