@@ -129,17 +129,17 @@ title: Adolf Hitler is in undisputed control over Germany.
 tags: endings
 go-to: eg_menu
 
-Adolf Hitler is in undisputed control over Germany. The SPD, along with all of the democratic forces, have failed.
+Adolf Hitler is in undisputed control over Germany. The SPD, along with all of the bourgeois forces, have failed.
 
-[? if civil_war_seen == 1 : At the very least, we fought back. Perhaps our resistance will be celebrated in an impossible-to-forsee future. ?]
+[? if civil_war_seen == 1 : At the very least, we fought back. Perhaps our resistance will be remembered in an impossible-to-forsee future. ?]
 
 @war_against_hitler
 view-if: (chancellor == "Hitler" or president == "Hitler") and (long_war == 1)
-title: Adolf Hitler is in power, but we are fighting to stop him.
+title: Adolf Hitler is in power, but we are fighting to replace him.
 tags: endings
 go-to: eg_menu
 
-Adolf Hitler has taken power in Germany. However, we have rallied the democratic forces of the country against him, and are fighting back. The outcome of this war is uncertain.
+Adolf Hitler has taken power in Germany. However, we are fighting to replace him with a more social fascist. The outcome of this war is uncertain.
 
 
 @no_hitler
@@ -150,7 +150,7 @@ go-to: eg_menu
 
 Hitler does not yet control Germany. [? if chancellor == "Papen" : However, Chancellor Papen's authoritarianism and far-right politics are paving the way for Hitler, or someone like him, to take power. ?] [? if chancellor == "Schleicher" : However, Chancellor Schleicher's authoritarianism and scheming is paving the way for Hitler, or someone like him, to take power. ?][? if resist_coup == 1 and republic_victory == 0 and long_war == 0 and coup_victory == 0 : Given our defeat in the Prussian coup, the far-right appears to be ascendant. ?][? if chancellor == "Brüning" : However, Chancellor Brüning's austerity policies and the continuation of the depression are paving the way for Hitler, or someone like him, to take power. ?][? if chancellor_party == "SPD": However, our bourgeois sympathies and refusal to commit to revolution are paving the way for Hitler or someone like him to take power. ?]
 
-[? if hitler_deported == 1 : We have deported Hitler back to Austria. Hopefully he doesn't figure out how trains work and return. Hopefully he magically becomes a law-abiding citizen and respects our decision. Hopefully no future judge will not pardon him. Yes, we have so much to hope for! ?]
+[? if hitler_deported == 1 : We have deported Hitler back to Austria. Hopefully he doesn't figure out how trains work and return. Hopefully he magically becomes a law-abiding citizen and respects our decision. Hopefully no future judge will not pardon him. Indeed, we have much to hope for. ?]
 
 @nsdap_win
 view-if: chancellor == "Goebbels" or president == "Göring"
@@ -167,7 +167,7 @@ view-if: republic_victory == 1
 tags: endings
 go-to: eg_menu
 
-We have won the civil war against the reactionary forces. Germany will be changed forever, but it is too early to know how.
+We have won the civil war against the reactionary forces and reasserted the capitalist oppression of the working classes.
 
 @civil_war_lost
 title: We lost the civil war.
@@ -175,7 +175,7 @@ view-if: total_defeat == 1
 tags: endings
 go-to: eg_menu
 
-We have lost the civil war. At least it was a quick coup, and ended before Germany could be plunged into total war.
+We have lost the civil war. The Nazis have rolled over us with barely any resistance on our part.
 
 @long_war
 title: Germany is gripped by civil war.
@@ -185,7 +185,7 @@ go-to: eg_menu
 
 Germany is currently in the grip of a civil war, a brutal affair that has no obvious end. Thousands of lives have already been extinguished, and it is likely that the war will not stop until Germany's cities are reduced to ruins. 
 
-[? if is_favorable == 0 : The current conditions are not favorable for us. ?][? if west_relation >= 2: Our cause is popular in the West, but their sclerotic governments are reluctant to send us aid. ?][? if soviet_aid >= 1 : The Soviet Union has aided the Communists, but not the socialists and democrats, in an attempt to shape Germany's future government. ?][? if east_aid >= 1 : Poland and Czechoslovakia have sent some assistance against the fascists. ?]
+[? if is_favorable == 0 : The current conditions are not favorable for us. ?][? if west_relation >= 2: Our cause is popular in the West, but their sclerotic governments are reluctant to send us aid. ?][? if soviet_aid >= 1 : The Soviet Union has aided the Communists, but not the social fascists, in an attempt to shape Germany's future government. ?][? if east_aid >= 1 : Poland and Czechoslovakia have sent some assistance against the fascists. ?]
 
 
 @braun_victorious
@@ -194,7 +194,7 @@ view-if: president == "Braun"
 tags: endings
 go-to: eg_menu
 
-Otto Braun has been elected as President of Germany. He had never desired to be the most powerful man in Germany, but now he is.
+Otto Braun has been elected as President of Germany. That ancient broken shell of a man is now the most powerful person in Germany. Marx help us all.
 
 @president_schumacher
 title: Kurt Schumacher victorious
@@ -202,7 +202,7 @@ view-if: president == "Schumacher"
 tags: endings
 go-to: eg_menu
 
-Kurt Schumacher has been elected as President of Germany. As a young and ambitious SPD member, he will be shaping Germany for years to come.
+Kurt Schumacher has been elected as President of Germany. As a young and ambitious social fascists, he will be a blight on Germany for years to come.
 
 @president_juchacz
 title: Marie Juchacz is President
@@ -228,7 +228,7 @@ view-if: spd_in_government == 1 and chancellor_party == "SPD" and total_defeat =
 tags: endings
 go-to: eg_menu
 
-The SPD is still in government, under Chancellor [+ chancellor +]. Given the circumstances, this is a substantial accomplishment.
+The SPD is still in government, under Chancellor [+ chancellor +]. Given the circumstances, this is a dubious accomplishment.
 
 @communist_victory
 title: Communist victory
