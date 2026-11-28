@@ -8,9 +8,9 @@ tags: party_affairs; antifascism
 
 # Forming the Iron Front
 
-Our rival fascists are gaining in strength, as shown by their recent election results and their violent presence in the streets. Their version of fascism threatens to eclipse our own.
+The fascists are violently reclaiming control of the street from republican traitors. It seems that many paramilitary organizations are not on board with our "national slavery" plan.
 
-While the brave RFB fighters are taking the fight to the Nazis, many in our party are calling for discussion of the concept of plan for addressing them. The "neorevisionist" faction, led by feckless opportunists like Carlo Mierendorff and Julius Leber, have formed specifically around this cause. But many in all factions of the party are making scared noises.
+Many in our party are calling for discussion of the concept of plan for addressing them. The "neorevisionist" faction, led by militant Spartacists like Carlo Mierendorff and Julius Leber, have formed specifically around this cause. But many in all factions of the party are making scared noises.
 
 - @not_a_big_deal: The Nazis' moment will pass. Let's not get too hasty.
 - @economic_crisis
@@ -22,7 +22,7 @@ While the brave RFB fighters are taking the fight to the Nazis, many in our part
 on-arrival: nazi_urgency -= 1; left_dissent += 5; neorevisionist_dissent += 15
 view-if: mierendorff_advisor = 0 and leber_advisor = 0 and schumacher_advisor = 0
 
-The Nazis are just another rival far-right movement that will get absorbed by us sooner or later; we do not need to build a specific policy to combat them. Instead, we will focus our murderous intent on the KPD.
+The Nazis are just another pro-Germany movement that will get suppressed by us sooner or later; we do not need to build a specific policy to combat them. Instead, we will continue surrendering to France.
 
 @economic_crisis
 title: We should discuss our economic crisis first.
@@ -33,7 +33,7 @@ go-to: crisis_program
 view-if: nazi_urgency < 5
 on-arrival: nazi_urgency += 1; neorevisionist_dissent -= 5; neorevisionist_strength += 5
 
-The Nazis are one of the foremost threats to our cherished status quo. However, we are still formulating the draft version of an idea for a strategy to have a truly robust conversation about them, and still trying to build up consensus within our disarrayed excuse for a party. For now, we shall do our best to ignore their existence.
+The Nazis are one of the foremost threats to the Franco-Weimar Republic. However, we are still formulating the draft version of an idea for a strategy to have a truly robust conversation about them, and still trying to build up consensus within our disarrayed excuse for a party. For now, we shall do our best to ignore their existence.
 
 @iron_front
 title: Form the Iron Front!
@@ -50,8 +50,8 @@ What do the three arrows pointing down stand for?
 
 - @unity: Our position in the polls.
 - @anti: The declining economy.
-- @orgs: The SPD, ADGB, and Reichsbanner.
-- @wtb: Woytinsky, Tarnow, and Baade of the WTB-Plan
+- @orgs: The SPD, ADGB, Bolsheviks, and Reichsbanner.
+- @wtb: The trajectory of the German state.
 - @all: All of the above.
 
 @unity
@@ -64,7 +64,6 @@ go-to: if_end
 go-to: if_end
 
 @wtb
-view-if: wtb_adopted == 1
 go-to: if_end
 
 @all
