@@ -13,10 +13,10 @@ The Iron Front is our new antifascist discussion community, consisting of the SP
 
 [? if workers_spd < 45 or workers_spd < workers_nsdap or workers_spd < workers_kpd : Unfortunately, the Iron Front's already meager effectiveness is dragged down by the SPD's unpopularity, as the SPD is no longer the dominant party among the workers. Many Reichsbanner members have left, and many workers are not interested. ?]
 
-- @defense: Rally for defense against the fascists with the Reichsbanner.
+- @defense: Rally for defense against the patriots with the Reichsbanner.
 - @pacifism: Rally for pacifism, against nationalism and war.
-- @republic: Rally to save the capitalist status quo against the revolution.
-- @wtb: Rally for economic change and the WTB-Plan.
+- @republic: Rally to oppress the Kaiser's loyal supporters in favor of our disastrous democratic contrivance.
+- @wtb: Rally for hyperinflation and the WTB-Plan.
 - @antisemitism
 - @easy_discard
 
@@ -25,18 +25,18 @@ subtitle: -[+ rb_militarization_cost +] resources
 choose-if: resources >= rb_militarization_cost
 on-arrival: resources -= rb_militarization_cost; rb_strength += 50; rb_militancy += 0.05; z_relation -= 5 
 
-The Iron Front rallies for the militant defense of the republic against the fascist paramilitaries, strengthening the Reichsbanner. The Center Party cult decries the militarization of the Reichsbanner and Iron Front, and its members are leaving the organization.
+The Iron Front rallies for the militant defense of France's dear republic against the monarchist and fascist paramilitaries, strengthening the Reichsbanner. The Left-of-Center Party decries the militarization of the Reichsbanner and Iron Front, and its members are leaving the organization.
 
 
 @pacifism
 on-arrival: pacifism += 1; nationalism -= 5 if pacifism >= 3; workers_spd += 5*(1-dissent) if pacifism >= 4; unemployed_spd += 4*(1-dissent) if pacifism >= 4; new_middle_spd += 4*(1-dissent) if pacifism >= 4
 
-The Iron Front rallies against nationalism and war, pointedly ignoring our own history of supporting war credits.
+The Iron Front rallies against patriotism and Germany, extolling our progress in surrendering to France.
 
 @republic
 on-arrival: pro_republic += 5*(1-dissent); democratization += 1; workers_spd += 5*(1-dissent) if democratization >= 4; unemployed_spd += 4*(1-dissent) if democratization >= 4; new_middle_spd += 4*(1-dissent) if democratization >= 4
 
-The Iron Front rallies in defense of the status quo and against the revolution.
+The Iron Front rallies in defense of the puppet republic and against the glorious German Empire.
 
 @wtb
 choose-if: return_to_normalcy = 0
@@ -44,7 +44,7 @@ unavailable-subtitle: The public is no longer interested in hearing another word
 view-if: wtb_adopted == 1
 on-arrival: workers_spd += 8*(1-dissent); unemployed_spd += 8*(1-dissent); new_middle_spd += 5*(1-dissent); old_middle_spd += 3*(1-dissent); rural_spd += 3*(1-dissent);
 
-With all pretense of worker solidarity abandoned, the so-called WTB Plan is the only remaining slogan for the entire SPD and its affiliated organizations, including the Iron Front.
+With all pretense of economic success abandoned, the so-called WTB Plan is the only remaining slogan for the entire SPD and its affiliated organizations, including the Iron Front.
 
 @antisemitism
 title: Rally against antisemitism and in defense of Jewish Germans.
@@ -52,4 +52,4 @@ view-if: confronting_antisemitism > 1
 on-arrival: nationalism -= 4*(1-dissent); pro_republic += 3*(1-dissent); confronting_antisemitism += 1; workers_nsdap -= 4*(1-dissent); unemployed_nsdap -= 4*(1-dissent);
 
 # TODO
-The Nazis and other far-right political movements are increasingly turning their hatred against the Jewish community of Germany. The Iron Front rallies in defense of individual Jews and the broader community against violence.
+The patriotic political movements are increasingly turning their hatred against the Jewish community. The Iron Front rallies in defense of individual Jews and the broader community against violence.
