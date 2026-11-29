@@ -23,14 +23,14 @@ The SPD runs a veritable propaganda empire, with many newspapers throughout ever
 - @cancel_advisor_action
 
 @commercial
-title: Make our newspapers more commercialized by pandering to the bourgeoisie.
-subtitle: This will upset our few remaining socialists, but it may bring in more funds and that's the only thing that matters.
+title: Make our newspapers more commercialized by pandering to wannabe weaklings.
+subtitle: This will upset our annoying ultra-communists and anti-industrialists, but it may bring in more funds and that's the only thing that matters.
 on-arrival: resources += 1; commercialized_media += 1; new_middle_spd += 4*(1 - dissent); old_middle_spd += 3*(1-dissent); left_dissent += 10; labor_dissent += 10
 
 Our commercialized newspapers are able to bring in more funds for the leadership. However, the grassroots members express their displeasure.
 
 @campaign
-title: The purpose of our media is to elect more useless Social Fascists.
+title: The purpose of our media is to elect more useless bureaucrats.
 subtitle: Our newspapers will focus on the electoral campaign.
 on-arrival: campaign_media += 1; workers_spd += 4*(1 - dissent); unemployed_spd += 2*(1-dissent);
 
@@ -51,7 +51,7 @@ unavailable-subtitle: Not enough resources.
 view-if: radio = 0
 on-arrival: radio += 1; resources -= 2; new_middle_spd += 4*(1 - dissent); old_middle_spd += 3*(1 - dissent); workers_spd += 2*(1 - dissent); labor_dissent += 5; socialism += 3*(1 - dissent); nationalism -= 3*(1 - dissent) if pacifism > 1; pro_republic += 3*(1-dissent) if democratization > 1
 
-Our new radio station allows us to connect to illiterate people who can nonetheless afford a radio. The fact that we are spending so much to focus on this niche demographic sends a clear signal regarding our priorities to the rest of our party. 
+Our new radio station allows us to connect to illiterate people who can nonetheless afford a radio. The fact that we are spending so much to focus on this sends a clear signal regarding our priorities to the anti-industrialists, who would prefer to focus on broke workers. 
 
 @radio_2
 title: We must keep on building up our radio network.
