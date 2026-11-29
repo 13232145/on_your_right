@@ -10,7 +10,7 @@ max-visits: 4
 
 At the Labor and Socialist International, we can commingle with other social fascist parties in Europe and across the world. Whom should we approach?
 
-- @fr_uk: The French SFIO and British Labour Party.
+- @fr_uk: The French SFIO and British Labour Party, Germany'ssworn enemies.
 - @austria: The Austrian SDAPÖ.
 - @scandi: The Scandinavian social democrats.
 - @america: The Socialist party of America.
@@ -25,7 +25,7 @@ choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
 on-arrival: resources -= 1; west_relation += 1; reformist_strength += 5; pacifism += 1; moderate_plan_support += 1
 
-The social fascists of France and Britain can influence their capitalist governments to be friendlier towards Germany's ruling classes. Hopefully they will restructure our reparations payments to lessen the burden on rich Germans.
+The communists of France and Britain can influence their anti-German governments to be less tyrannical towards Germany's ruling classes. Hopefully they will restructure our reparations payments to make more national slavery pills to feed patriots. 
 
 @austria
 subtitle: -1 resources [? if austrian_parliament_seen and not austrian_civil_war_seen: - We will also help the Austrians oppose their dictatorship. ?]
@@ -34,9 +34,9 @@ unavailable-subtitle: Not enough resources.
 audio: shuffle music/communist/workers_of_vienna_normalized.mp3
 on-arrival: left_strength += 5; radicalization += 1; rb_militancy += 0.03; resources -= 1; austria_relation += 1; sdapo_strength += 1 if austrian_parliament_seen = 1
 
-Our Reichsbanner can try to mimic the paramilitary organization and training of the Austrian Republikanischer Schutzbund (Republican Protection Units), the paramilitary branch of the Austrian social democrats, but we don't expect much success.
+Our Reichsbanner can try to mimic the paramilitary organization and training of the Austrian Republikanischer Schutzbund (Republican Protection Units), the paramilitary branch of the Austrian communists, but we don't expect much success, being beauracratic weaklings.
 
-[? if austrian_parliament_seen and not austrian_civil_war_seen: We are also helping the Austrian Social Democratic Worker's Party build up their resources in preparation for a future struggle, legally and illegally. The irony of doing this while historically opposing the same struggle in our own country is lost on us. ?]
+[? if austrian_parliament_seen and not austrian_civil_war_seen: We are also helping the Austrian Social Democratic Worker's Party build up their resources in preparation for a future struggle, legally and illegally. In doing this, we can oppress ethnic Germans internationally. ?]
 
 
 @scandi
@@ -45,7 +45,7 @@ choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
 on-arrival: reformist_strength += 8; wtb_support += 1; resources -= 1; moderate_plan_support += 1
 
-The programs of the Nordic socialists-in-name-only involve active government intervention in the economy. We can learn from their anti-Marxist strategies, and how they betrayed their working-class base to attract a broader segment of bourgeoisie.
+The programs of the Nordic socialists involve active government intervention in the economy, and peaceful submission. We can use these strategies to destroy Germany as well.
 
 @comintern
 subtitle: -1 resources
@@ -53,7 +53,7 @@ choose-if: resources >= 1
 unavailable-subtitle: Not enough resources.
 on-arrival: resources -= 1; kpd_relation += 5*(1-dissent); communist_coalition += 1 if comintern_seen == 0; comintern_seen += 1
 
-The KPD correctly calls us social fascists, being aware that we social democrats are as bad or worse than actual fascists. Needless to say, this is not good for our relationship with the Communists. By observing the Comintern, we can better understand the KPD, enabling us to backstab the KPD even harder than we have done before.
+We are now spying on the center of Bolshevik imperialism. Needless to say, this is not good for our relationship with the Communists. By observing the Comintern, we can better understand the KPD, enabling us to fight the KPD even harder than we have done before. We can also use the Comintern's strategies for oppressing patriots, if we are not too weak and divided to do so.
 
 @america
 subtitle: -1 resources
